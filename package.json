@@ -1,0 +1,33 @@
+{
+  "name": "lobeworks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An open radio-frequency lab: sixteen tools on one tested electromagnetics engine.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Reihaneh Rahmati",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:server": "node scripts/build-server.mjs",
+    "start": "node server-dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "e2e": "playwright test",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/martian-mono": "^5.1.0",
+    "@fontsource/unbounded": "^5.1.0",
+    "@fontsource/work-sans": "^5.1.0",
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.10.0",
+    "@types/three": "^0.170.0",
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
